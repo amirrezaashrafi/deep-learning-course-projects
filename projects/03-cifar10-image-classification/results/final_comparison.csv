@@ -1,0 +1,5 @@
+Model,Params,Accuracy,Precision,Recall,F1,Pretrained,Notes
+CNN-1 (Baseline),"2,122,090",0.7235,0.7226,0.7235,0.7205,No,"Lightweight, no regularization"
+CNN-2 (Regularized),"667,370",0.8379,0.8376,0.8379,0.8361,No,"BN + Dropout + L2, no augmentation"
+CNN-2 + Augmentation,"667,370",0.8647,0.8643,0.8647,0.8631,No,BN + Dropout + L2 + HFlip + RandomCrop + ColorJitter
+ResNet-18 (Fine-tuned),"11,181,642",0.8904,0.8901,0.8904,0.8901,Yes (ImageNet),Phase1 head only + Phase2 fine-tune (layer3/4)
